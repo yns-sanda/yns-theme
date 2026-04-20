@@ -1,0 +1,48 @@
+# Windows
+Thumbs.db
+desktop.ini
+.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.directory
+*~
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build / Dist
+dist/
+build/
+*.log
+
+# WordPress
+wp-config-local.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup*
+wp-content/themes/twenty*/
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+
+# Docker
+.dockerignore
+docker-compose.override.yml
