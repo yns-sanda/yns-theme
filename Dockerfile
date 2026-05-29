@@ -1,4 +1,4 @@
-FROM wordpress:6.9.4
+FROM wordpress:7.0
 
 # PHPのアップロードサイズ上限を100MBに設定
 RUN echo "upload_max_filesize = 100M" >> /usr/local/etc/php/conf.d/uploads.ini && \

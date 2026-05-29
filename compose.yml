@@ -2,7 +2,6 @@ services:
   wordpress:
     container_name: wordpress
     build: .
-    image: yns-wordpress:6.9.4
     ports:
       - "8000:80"
     volumes:
