@@ -1,0 +1,1 @@
+ScrollReveal().reveal('.headline', { delay: 200, distance: '50px' });

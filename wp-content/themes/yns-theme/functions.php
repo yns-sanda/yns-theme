@@ -18,3 +18,12 @@ function enqueue_swiper_assets() {
     wp_enqueue_style('swiper-custom-css', get_theme_file_uri('/assets/css/swiper-custom-style.css'), array('swiper-css'), '1.0.0');
 }
 add_action('wp_enqueue_scripts', 'enqueue_swiper_assets');
+
+function enqueue_scrollreveal_assets() {
+    // ScrollRevealのScriptを読み込む
+    wp_enqueue_script('scrollreveal-js', 'https://unpkg.com/scrollreveal', array(), null, true);
+
+    // ScrollRevealの初期化Scriptを読み込む
+    wp_enqueue_script('scrollreveal-init', get_theme_file_uri('/assets/js/scrollreveal-init.js'), array('scrollreveal-js'), '1.0.0', true);
+}
+add_action('wp_enqueue_scripts', 'enqueue_scrollreveal_assets');
