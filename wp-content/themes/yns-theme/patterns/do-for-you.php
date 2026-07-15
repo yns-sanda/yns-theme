@@ -7,8 +7,8 @@
  */
 ?>
 
-<!-- wp:group {"tagName":"section","align":"wide","style":{"spacing":{"padding":{"top":"60px","bottom":"60px"}}},"layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignwide" style="padding-top:60px;padding-bottom:60px"><!-- wp:heading {"style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|deep-green"}}}},"textColor":"deep-green","fontSize":"large"} -->
+<!-- wp:group {"tagName":"section","metadata":{"categories":["features"],"patternName":"yns-theme/do-for-you","name":"お悩みセクション"},"align":"wide","style":{"spacing":{"padding":{"top":"60px","bottom":"60px","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignwide" style="padding-top:60px;padding-right:var(--wp--preset--spacing--40);padding-bottom:60px;padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"style":{"typography":{"textAlign":"center"},"elements":{"link":{"color":{"text":"var:preset|color|deep-green"}}}},"textColor":"deep-green","fontSize":"large"} -->
 <h2 class="wp-block-heading has-text-align-center has-deep-green-color has-text-color has-link-color has-large-font-size">こんなお悩みはありませんか？</h2>
 <!-- /wp:heading -->
 

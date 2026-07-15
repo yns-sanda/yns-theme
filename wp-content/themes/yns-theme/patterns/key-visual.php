@@ -8,15 +8,40 @@
  */
 ?>
 
-<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"100px","bottom":"100px"}},"color":{"background":"#f4f7f6"},"background":{"backgroundImage":{"url":"http://localhost:8000/wp-content/uploads/2026/05/jimoadoキャッチ画像2.webp","id":30,"source":"file","title":"jimoadoキャッチ画像2"},"backgroundSize":"cover","backgroundAttachment":"fixed","backgroundPosition":"82% 43%"},"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","layout":{"type":"constrained","justifyContent":"center"}} -->
-<section class="wp-block-group alignfull has-white-color has-text-color has-background has-link-color" style="background-color:#f4f7f6;padding-top:100px;padding-bottom:100px"><!-- wp:group {"layout":{"type":"constrained","contentSize":"600px"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":1,"style":{"typography":{"lineHeight":"1.4"}}} -->
-<h1 class="wp-block-heading" style="line-height:1.4"><strong>「ネットやSNSはよくわからない」<br>そうお悩みの経営者様へ。</strong></h1>
-<!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"20px","bottom":"30px"}}},"fontSize":"medium"} -->
-<p class="has-medium-font-size" style="margin-top:20px;margin-bottom:30px">JimoAdo（ジモアド）は、見慣れた「紙の広告」から、InstagramやTikTokなどの「デジタル集客」へ自然にお客様を誘導する、同化コンテンツ広告サービスです。難しい操作は一切不要。あなたの街のビジネスを、紙とデジタルの力で応援します。</p>
-<!-- /wp:paragraph -->
+<!-- wp:group {"tagName":"section","metadata":{"categories":["gallery"],"patternName":"yns-theme/key-visual","name":"キービジュアル"},"align":"full","style":{"color":{"background":"#f4f7f6"},"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull has-background" style="background-color:#f4f7f6;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:group {"metadata":{"name":"Swiper"},"className":"swiper","layout":{"type":"default"}} -->
+<div class="wp-block-group swiper"><!-- wp:group {"metadata":{"name":"Swiper-Wrapper"},"className":"swiper-wrapper","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group swiper-wrapper"><!-- wp:group {"metadata":{"name":"Swiper-Slide"},"className":"swiper-slide","layout":{"type":"default"}} -->
+<div class="wp-block-group swiper-slide"><!-- wp:image {"id":85,"sizeSlug":"full","linkDestination":"none","align":"center","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<figure class="wp-block-image aligncenter size-full" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><img src="http://localhost:8000/wp-content/uploads/2026/05/新聞で家族団らん.webp" alt="" class="wp-image-85"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Swiper-Slide"},"className":"swiper-slide","layout":{"type":"default"}} -->
+<div class="wp-block-group swiper-slide"><!-- wp:image {"id":85,"sizeSlug":"full","linkDestination":"none","align":"center","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<figure class="wp-block-image aligncenter size-full" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><img src="http://localhost:8000/wp-content/uploads/2026/05/新聞で家族団らん.webp" alt="" class="wp-image-85"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Swiper-Slide"},"className":"swiper-slide","layout":{"type":"default"}} -->
+<div class="wp-block-group swiper-slide"><!-- wp:image {"id":85,"sizeSlug":"full","linkDestination":"none","align":"center","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<figure class="wp-block-image aligncenter size-full" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><img src="http://localhost:8000/wp-content/uploads/2026/05/新聞で家族団らん.webp" alt="" class="wp-image-85"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"swiper-pagination"},"className":"swiper-pagination ","layout":{"type":"constrained"}} -->
+<div class="wp-block-group swiper-pagination"><!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"About"},"style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"level":1,"style":{"typography":{"lineHeight":"2.4","textAlign":"center"}},"fontSize":"x-large"} -->
+<h1 class="wp-block-heading has-text-align-center has-x-large-font-size" style="line-height:2.4"><strong>三田市で創業３０年。</strong><br>"<strong>新聞の信頼"と、</strong><br>"<strong>地域密着"ポスティング、</strong><br><strong>あなたのお店を隅々まで。</strong></h1>
+<!-- /wp:heading -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"deep-green","style":{"border":{"radius":"4px"}}} -->

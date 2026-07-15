@@ -1,14 +1,14 @@
 <?php
 /**
  * Title: 価格表
- * Slug: yns-theme/pricing
+ * Slug: yns-theme/yns-pricing
  * Description: 価格表セクション。
- * Categories: call-to-action
+ * Categories: about
  * Keywords: pricing, price
  */
 ?>
 
-<!-- wp:group {"tagName":"section","metadata":{"categories":["call-to-action"],"patternName":"yns-theme/pricing","name":"価格表"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"tagName":"section","metadata":{"categories":["about"],"patternName":"yns-theme/yns-pricing","name":"価格表"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"layout":{"type":"constrained"}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30)"><!-- wp:heading {"style":{"typography":{"textAlign":"center"},"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}},"elements":{"link":{"color":{"text":"var:preset|color|deep-green"}}}},"textColor":"deep-green","fontSize":"large"} -->
 <h2 class="wp-block-heading has-text-align-center has-deep-green-color has-text-color has-link-color has-large-font-size" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">料金プラン</h2>
 <!-- /wp:heading -->
