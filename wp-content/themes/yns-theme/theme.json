@@ -7,6 +7,40 @@
 			"contentSize": "900px"
 		},
 		"typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "Noto Sans",
+                    "name": "Noto Sans",
+                    "slug": "noto-sans",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Noto Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "100 900",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/Noto_Sans_JP/NotoSansJP-VariableFont_wght.ttf"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "fontFamily": "Noto Serif",
+                    "name": "Noto Serif",
+                    "slug": "noto-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Noto Serif",
+                            "fontStyle": "normal",
+                            "fontWeight": "100 900",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/Noto_Serif_JP/NotoSerifJP-VariableFont_wght.ttf"
+                            ]
+                        }
+                    ]
+                }
+            ],
 			"textIndent": "all"
 		},
         "color": {
