@@ -61,6 +61,26 @@
                     "color": "#f9f9f9"
                 }
             ]
+        },
+        "settings": {
+            "blockGap": "16px",
+            "margin": {
+                "top": "60px"
+            }
+        }
+	},
+    "styles": {
+        "elements": {
+            "link": {
+                "typography": {
+                    "textDecoration": "none"
+                },
+                ":hover": {
+                    "typography": {
+                        "textDecoration": "underline"
+                    }
+                }
+            }
         }
 	}
 }
