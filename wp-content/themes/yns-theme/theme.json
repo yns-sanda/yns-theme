@@ -46,9 +46,19 @@
         "color": {
             "palette": [
                 {
-                    "name": "Deep Green",
-                    "slug": "deep-green",
-                    "color": "#094615"
+                    "name": "Contrast",
+                    "slug": "contrast",
+                    "color": "#111111"
+                },
+                {
+                    "name": "Base",
+                    "slug": "base",
+                    "color": "#ffffff"
+                },
+                {
+                    "name": "Accent 1",
+                    "slug": "accent-1",
+                    "color": "#2b2b2b"
                 },
                 {
                     "name": "Light Gray",
@@ -82,5 +92,5 @@
                 }
             }
         }
-	}
+    }
 }
